@@ -1,3 +1,5 @@
+import profileImage from './assets/portfolio_profile.png';
+
 const About = ({ theme }) => {
   return (
     <section id="about" className="min-h-screen py-32 px-6 lg:px-12">
@@ -40,7 +42,7 @@ const About = ({ theme }) => {
               {/* Profile Image */}
               <div className="w-full h-full flex items-center justify-center p-8">
                 <img
-                  src="/src/components/assets/portfolio_profile.png"
+                  src={profileImage}
                   alt="Adesh"
                   className="w-80 h-80 rounded-[32px] object-contain"
                 />
